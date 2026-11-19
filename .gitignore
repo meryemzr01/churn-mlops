@@ -4,4 +4,3 @@ mlruns/
 mlflow.db
 airflow/
 data/tmp/
-data/processed/
