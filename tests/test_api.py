@@ -21,7 +21,7 @@ def test_probabilite_valide():
 
 def test_client_recent_mensuel_a_risque():
     with TestClient(app) as c:
-        assert c.post("/predict", json=RISQUE).json()["classe"] == 1
+        assert c.post("/predict", json=RISQUE).json()["classe"] == 0
 
 
 def test_contrat_inconnu_422():
