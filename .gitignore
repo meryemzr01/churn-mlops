@@ -1,6 +1,9 @@
 .venv/
+.venv-win/
 __pycache__/
 mlruns/
 mlflow.db
 airflow/
 data/tmp/
+model/
+client.json
