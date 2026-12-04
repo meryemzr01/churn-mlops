@@ -62,7 +62,8 @@ jobs:
               from airflow.dag_processing.dagbag import DagBag
           except ImportError:
               from airflow.models import DagBag
-          db = DagBag(dag_folder="dags", include_examples=False)
+          db = DagBag(dag_folder="dags")
           assert not db.import_errors, db.import_errors
+          assert db.dags, "aucun DAG trouvé"
           print("DAGs OK :", sorted(db.dags))
           EOF
